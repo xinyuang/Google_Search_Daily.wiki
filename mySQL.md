@@ -1,13 +1,13 @@
-mysql -u root -p
+`mysql -u root -p`
 
-CREATE DATABASE google_search_daily
+`CREATE DATABASE google_search_daily`
 
-CREATE USER 'admin'@'localhost' IDENTIFIED BY 'flag';
+`CREATE USER 'admin'@'localhost' IDENTIFIED BY 'flag';`
 
-USE google_search_daily
+`USE google_search_daily`
 
 Once you are logged in to mysql, grant privileges to the user test (remember to change password)
 
-GRANT ALL PRIVILEGES ON google_search_daily.* TO 'admin'@'%' identified by 'flag';
+`GRANT ALL PRIVILEGES ON google_search_daily.* TO 'admin'@'%' identified by 'flag';`
 
-FLUSH PRIVILEGES;
+`FLUSH PRIVILEGES;`
