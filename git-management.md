@@ -28,7 +28,7 @@ revert to older version
 `git checkout 15f270bacd408c17419be5d7ee6307f9c2bd55c4 -- datatools/DataUtils.py  `
 
 We'd better not push current branch to origin, instead merge into master first  
-`git push -u origin [your_branch] #push your branch to origin  `
+`git push -u origin [your_branch]` #push your branch to origin  
 
 Show differences  
 `git diff ` 
