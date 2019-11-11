@@ -1,3 +1,5 @@
+Setup mySQL
+
 `mysql -u root -p`
 
 `CREATE DATABASE google_search_daily`
