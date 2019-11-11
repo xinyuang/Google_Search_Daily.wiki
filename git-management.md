@@ -7,9 +7,9 @@ Manage git
 `git log  `
 
 Manage branch  
-`git checkout -b [new_branch] #create a new branch  `
-`git checkout [your_branch] #switch to your_branch  `
-`git branch #see all branches  `
+`git checkout -b [new_branch]` #create a new branch  
+`git checkout [your_branch]` #switch to your_branch  
+`git branch ` #see all branches  
 
 Edit, add and commit your files in current branch.  
 `git status  `
