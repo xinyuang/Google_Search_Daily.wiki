@@ -4,6 +4,11 @@ To update packages:
 `npm update`  
 `yarn upgrade`  
 
+To use material-UI:  
+`yarn add @material-ui/core`  
+`yarn add @material-ui/icons`  
+
+
 If mySQL cannot be connected, try:  
 `netstat -ln | grep -o -m 1 -E '\S*mysqld?\.sock'`  
 `ln -s /var/mysql/mysql.sock /tmp/mysql.sock`  
