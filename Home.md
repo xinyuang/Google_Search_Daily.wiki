@@ -7,3 +7,16 @@ To update packages:
 If mySQL cannot be connected, try:  
 `netstat -ln | grep -o -m 1 -E '\S*mysqld?\.sock'`  
 `ln -s /var/mysql/mysql.sock /tmp/mysql.sock`  
+
+If mnv build failed, try:  
+add `
+            <plugin>
+			    <groupId>org.apache.maven.plugins</groupId>
+			    <artifactId>maven-surefire-plugin</artifactId>
+			    <version>2.19.1</version>
+			    <configuration>
+			        <testFailureIgnore>true</testFailureIgnore>
+			    </configuration>
+	        </plugin>
+`
+to the pom.xml
