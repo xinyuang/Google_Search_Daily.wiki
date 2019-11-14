@@ -13,3 +13,7 @@ Once you are logged in to mysql, grant privileges to the user test (remember to 
 `GRANT ALL PRIVILEGES ON google_search_daily.* TO 'admin'@'%' identified by 'flag';`
 
 `FLUSH PRIVILEGES;`
+
+
+For Version > 8:
+use: `mysql> GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' WITH GRANT OPTION;` to grand privileges.
