@@ -1,4 +1,13 @@
 Welcome to the Google_Search_Daily wiki!
+#Setup
+`cd ~/Google_Search_Daiy`  
+`mvn clean install -U`  
+`mvn spring-boot:run`  
+`cd ~/src/main/app`  
+`yarn install`  
+`yarn start`  
+
+
 
 To update packages:  
 `npm update`  
