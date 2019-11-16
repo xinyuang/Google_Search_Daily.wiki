@@ -1,5 +1,7 @@
 Welcome to the Google_Search_Daily wiki!  
 # Setup  
+First, install node, npm and yarn  
+Then  
 `cd ~/Google_Search_Daiy`  
 `mvn clean install -U`  
 `mvn spring-boot:run`  
