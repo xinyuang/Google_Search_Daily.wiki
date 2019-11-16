@@ -1,4 +1,4 @@
-Welcome to the Google_Search_Daily wiki!
+Welcome to the Google_Search_Daily wiki!  
 #Setup
 `cd ~/Google_Search_Daiy`  
 `mvn clean install -U`  
