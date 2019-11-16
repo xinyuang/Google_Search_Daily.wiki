@@ -8,7 +8,7 @@ Welcome to the Google_Search_Daily wiki!
 `yarn start`  
 
 
-
+# Update  
 To update packages:  
 `npm update`  
 `yarn upgrade`  
