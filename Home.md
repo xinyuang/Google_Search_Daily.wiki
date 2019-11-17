@@ -38,5 +38,8 @@ add `
 to the pom.xml
 
 Some useful links  
+jpa example  
 https://docs.spring.io/spring-data/jpa/docs/current/reference/html/#jpa.repositories  
-https://code-examples.net/en/q/176279a  
+
+log issue  
+https://www.tutorialspoint.com/spring_boot/spring_boot_logging.html  
