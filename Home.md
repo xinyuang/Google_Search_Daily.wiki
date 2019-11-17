@@ -38,4 +38,5 @@ add `
 to the pom.xml
 
 Some useful links  
+https://docs.spring.io/spring-data/jpa/docs/current/reference/html/#jpa.repositories  
 https://code-examples.net/en/q/176279a  
