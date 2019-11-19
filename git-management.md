@@ -1,3 +1,6 @@
+Clone git   
+`git clone --single-branch --branch <branchname> <remote-repo>`  
+
 Manage git  
 `git init .  `  
 `git remote add origin <your origin repo>  `  
