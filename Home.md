@@ -46,3 +46,6 @@ https://docs.spring.io/spring-data/jpa/docs/current/reference/html/#jpa.reposito
 
 log issue  
 https://www.tutorialspoint.com/spring_boot/spring_boot_logging.html  
+
+api link  
+https://docs.microsoft.com/en-us/rest/api/cognitiveservices-bingsearch/bing-news-api-v7-reference  
