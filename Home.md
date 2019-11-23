@@ -52,3 +52,6 @@ https://docs.microsoft.com/en-us/rest/api/cognitiveservices-bingsearch/bing-news
 
 model design  
 https://vladmihalcea.com/the-best-way-to-map-a-composite-primary-key-with-jpa-and-hibernate/
+
+jpa query  
+https://docs.spring.io/spring-data/jpa/docs/current/reference/html/#reference  
