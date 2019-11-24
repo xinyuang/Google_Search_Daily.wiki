@@ -55,3 +55,6 @@ https://vladmihalcea.com/the-best-way-to-map-a-composite-primary-key-with-jpa-an
 
 jpa query  
 https://docs.spring.io/spring-data/jpa/docs/current/reference/html/#reference  
+
+jwt intro  
+https://jwt.io/introduction/  
