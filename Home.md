@@ -58,3 +58,4 @@ https://docs.spring.io/spring-data/jpa/docs/current/reference/html/#reference
 
 jwt intro  
 https://jwt.io/introduction/  
+https://www.javainuse.com/spring/boot-jwt-mysql  
